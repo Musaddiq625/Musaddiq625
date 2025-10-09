@@ -7,7 +7,12 @@
 - 🌎 Open Source Contributer
 - 🔎 You can find me as **Musaddiq625**
 
-❤️ Love to implement custom solutions using Flutter
+_**❤️ Love to implement custom solutions using Flutter**_
+
+Flutter packages:
+- [cached_text_editing_controller](https://pub.dev/packages/cached_text_editing_controller)
+- [generic_bloc_listener](https://pub.dev/packages/generic_bloc_listener)
+- [screen_off](https://pub.dev/packages/screen_off)
 
 Built multiple games using Flutter:
 - [DigitWars](https://musaddiq625.github.io/digitwars/)
