@@ -32,17 +32,5 @@ More games under development 🚧
 
 ![Musaddiq's GitHub stats](https://github-readme-stats.vercel.app/api?username=musaddiq625\&rank_icon=github&theme=material-palenight)
 
-
-
-
-<!--### Leetcode Stats
-[![LeetCode Stats](https://leetcard.jacoblin.cool/Musaddiq625?theme=dark&extension=activity)](https://leetcode.com/Musaddiq625) -->
-
-<!-- ### Github Streaks
-![GitHub streak stats](https://github-readme-streak-stats.herokuapp.com/?user=Musaddiq625&style=dark) -->
-
-<!--### Github Stats
-![Musaddiq's github Stats](https://github-readme-stats.vercel.app/api?username=Musaddiq625&theme=material-palenight) -->
-
-[![@musaddiq625's Holopin board](https://holopin.io/api/user/board?user=musaddiq625)](https://holopin.io/@musaddiq625)
+[![An image of @musaddiq625's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/musaddiq625)](https://holopin.io/@musaddiq625)
 <br>
