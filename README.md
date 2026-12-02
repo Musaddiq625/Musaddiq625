@@ -1,39 +1,38 @@
-### Hallo 👋🏻, Ich bin Musaddiq
+# Musaddiq Ahmed Khan — Senior AI Product Engineer
 
-- 👨🏻‍💻 Senior AI Product Engineer
-- ⚡ Active on LinkedIn
-- 🍀 Mentor
-- 🌎 Open Source Contributer
-- 🇩🇪 Deutsch lernen
-- 🔎 You can find me as **Musaddiq625**
+I take AI from zero to production — multi-agent systems, MCP servers,
+on-device LLM inference — shipped across mobile, web, desktop, games and
+embedded. 10+ products, 1M+ users. 6+ years shipping, 2.5+ years leading
+Flutter teams.
 
-🤖 Working on Agentic AI, LLM, Orchestration, Multi Agent, Tool calling, etc. <br><br>
+## What I work with
 
-_**🦋 Transitioned from Flutter Role to AI Product Engineer**_
+**AI:** Agentic AI · multi-agent orchestration · MCP · on-device LLM
+(Gemma, llama.cpp, LiteRT-LM) · RAG · function calling
 
-### [👉🏻 My Portfilio](https://musaddiq625.carrd.co)
+**Systems:** Rust (real-time DSP, FFI) · Python · Fastify · FastAPI · PostgreSQL
 
-Flutter packages:
-- [screen_off](https://pub.dev/packages/screen_off) (3K+ Downloads)
-- [cached_text_editing_controller](https://pub.dev/packages/cached_text_editing_controller)
-- [generic_bloc_listener](https://pub.dev/packages/generic_bloc_listener)
+**Delivery:** Flutter (mobile · web · desktop · games) · Flame · WebRTC · Kotlin/Swift
 
-Built multiple games using Flutter:
-- [DigitWars](https://musaddiq625.github.io/digitwars/)
-- [Fluterius](https://musaddiq625.github.io/fluterius/)
+## Packages on pub.dev
 
-<a href="https://www.patreon.com/14675946/join" target="_blank" style="background-color:#ff424d; color:white; padding:8px 12px; border-radius:5px; text-decoration:none; display:inline-flex; align-items:center;">
-  <img src="https://pbs.twimg.com/media/DC4gjLRUMAAyQ92.jpg" alt="Patreon Logo" style="height:50px;">
-</a>
+- **screen_off** — 3K+ downloads
+- **cached_text_editing_controller**
+- **generic_bloc_listener**
 
-### [<img align="bottom" alt="Musaddiq625 | LinkedIn" width=25px src="https://cdn-icons-png.flaticon.com/512/174/174857.png">][linkedin] [Connect with me on Linkedin][linkedin]
+## Community
 
-[linkedin]: https://www.linkedin.com/in/musaddiq625
+- 🎤 Speaker — Flutter Flash 2.0, Flutter Karachi
+- 🧑‍🏫 Mentor — Flutter & mobile developers
+- 🌎 Open Source Contributor — contribution to Flutter's official ExpansionTile
+  widget; pub.dev structural improvement adopted by the Flutter team
+- 🎃 Hacktoberfest — Super Contributor 2025 · Completionist++ 2026
+  (one of 503 finishers out of 115,385 participants)
+- 🏆 Hackathons — Top 3% national / 8th regional, AISeekho Google Antigravity 2026
+  · Runner-up, Build with AI GDG Kolachi 2025
 
-### Hacktoberfest 2025:
-[![An image of @musaddiq625's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/musaddiq625)](https://holopin.io/@musaddiq625)
-<br>
-### Hacktoberfest 2026:
-<p align="center">
-<img width="600" height="600" alt="hacktoberfest-2026-sticker-book (1)" src="https://github.com/user-attachments/assets/c39a771f-ba1a-438b-a9ba-39088aa6d2e0" />
-</p>
+## Elsewhere
+
+Find me as **@musaddiq625** everywhere — portfolio · LinkedIn · Medium · DEV
+
+🇩🇪 Learning German — open to senior AI product engineering roles in Germany/remote.
